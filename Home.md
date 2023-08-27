@@ -30,6 +30,6 @@ Firstly, make sure that you have installed [Logitech G Hub](https://www.logitech
 
 If you select the _"Keys"_ menu on the top left (Below _"Assignments"_), you will have a list of possible keybinds.
 
-Now drag and drop buttons from the left side (from the list) to the right side on the desired wheel buttons. I suggest assigning them to buttons which do not exist on a keyboard, such as F13 to F24, which are supported by Background Timer.
+Now drag and drop buttons from the left side (from the list) to the right side on the desired wheel buttons. I suggest assigning them to buttons which do not exist on a keyboard, such as F13 to F15, which are supported by Background Timer. (Note: F16 to F25 are not supported)
 
 After this, you should be set to bind the three actions to buttons on your steering wheel.
