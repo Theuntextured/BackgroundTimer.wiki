@@ -1,8 +1,10 @@
 **Welcome to the Background Timer wiki!**
 
-After installing using the provided exe, msi or zip files, you are able to open the program. 
+After installing using the provided msi or zip files, you are able to open the program. 
 
 # The UI
+
+The UI for the program will change depending on whether the mouse is hovering over it or not. 
 
 ## Full UI
 
